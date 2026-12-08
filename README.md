@@ -90,7 +90,7 @@ The generated dataset contains:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/nikhilkumar210h-debug/Web-Scraping-Top-Indian-Companies-Using-Python.git
+git clone https://github.com/nikhil-kumar-210h/Web-Scraping-Top-Indian-Companies-Using-Python.git
 ```
 
 ### Install Dependencies
