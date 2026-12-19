@@ -1,5 +1,28 @@
-.idea/
-.ipynb_checkpoints/
+# Python bytecode and caches
 __pycache__/
 *.py[cod]
 *$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and editor settings
+.idea/
+.vscode/
+
+# Environment and local configuration
+.env
+.env.*
+*.local
+
+# Operating system files
+.DS_Store
+Thumbs.db
